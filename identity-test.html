@@ -1,0 +1,1 @@
+<!doctype html><title>HDR identity test</title><input id=k type=password placeholder=key><button id=b>Run</button><pre id=o></pre><script>b.onclick=async()=>{let r=await fetch('https://api.cross-deck.com/v1/entitlements/verify?userId=HDR-A-member-all-scopes',{headers:{Authorization:'Bearer '+k.value}});o.textContent=r.status+' '+(await r.text()).slice(0,900)};</script>
